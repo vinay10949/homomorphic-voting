@@ -49,7 +49,7 @@ A interactive web interface is available in the `ui/` directory using the Yew fr
 ### Building the Web UI
 1. Install Trunk: `cargo install trunk`
 2. Navigate to the UI directory: `cd ui`
-3. Build and serve: `trunk serve --features csr`
+3. Build and serve: `trunk serve --open`
 4. Open the provided URL in a browser.
 
 ## Dependencies
